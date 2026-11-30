@@ -115,8 +115,6 @@ amazon-prime-video-eda/
 └── README.md
 ```
 
-*Note: The repository structure assumes both CSV files are uploaded inside the `data/` folder.*
-
 ## Author
 
 **Digvijay Pathak**
